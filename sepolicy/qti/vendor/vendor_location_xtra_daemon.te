@@ -1,0 +1,1 @@
+allow vendor_location_xtra_daemon cgroup_v2:file r_file_perms;
